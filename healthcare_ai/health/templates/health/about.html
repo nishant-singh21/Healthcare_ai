@@ -1,0 +1,123 @@
+{% extends "health/base.html" %}
+{% block title %}About — Healthcare AI{% endblock %}
+{% block nav_about %}active{% endblock %}
+
+{% block extra_head %}
+<style>
+  .about-hero { padding: 3rem 0 2rem; }
+  .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .team-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 4px; padding: 1.2rem; text-align: center;
+  }
+  .team-avatar {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--card); border: 2px solid var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; margin: 0 auto 0.8rem;
+  }
+  .team-name   { font-weight: 600; font-size: 0.9rem; margin-bottom: 4px; }
+  .team-role   { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 1px; color: var(--muted); }
+  .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .feat-item {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 4px; padding: 1.2rem;
+  }
+  .feat-icon { font-size: 1.8rem; margin-bottom: 0.6rem; }
+  .feat-title { font-weight: 600; margin-bottom: 0.4rem; }
+  .feat-desc { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); line-height: 1.7; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="about-hero">
+  <p class="section-label">// ABOUT THIS SYSTEM</p>
+  <h1 style="font-size:2.2rem;color:var(--accent);">Healthcare AI</h1>
+  <p style="max-width:620px;color:var(--muted);font-size:0.95rem;line-height:1.7;margin-top:1rem;">
+    Healthcare AI is a comprehensive machine learning-based health-assistance platform integrating disease prediction,
+    medicine recommendation, personalised diet planning, and daily routine generation into a unified Django web application.
+    Built as a final-year B.Tech project at Sunder Deep Engineering College, Ghaziabad.
+  </p>
+</div>
+
+<hr>
+
+<p class="section-label">// KEY FEATURES</p>
+<div class="feat-grid">
+  <div class="feat-item">
+    <div class="feat-icon">🔬</div>
+    <div class="feat-title">Disease Prediction</div>
+    <div class="feat-desc">3 ML classifiers (LR, DT, RF). Auto best-model selection. 95.1% accuracy. Confidence scoring and differential top-3.</div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon">💊</div>
+    <div class="feat-title">Medicine Guidance</div>
+    <div class="feat-desc">OTC, prescription, and natural remedies. Age-based dosage. Contraindication warnings per condition.</div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon">🥗</div>
+    <div class="feat-title">Diet Planning</div>
+    <div class="feat-desc">Condition-specific meal plans with foods to eat, foods to avoid, and recipe suggestions.</div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon">🏃</div>
+    <div class="feat-title">Daily Routine</div>
+    <div class="feat-desc">Personalised exercise, hydration, medication timing, and sleep schedules based on age and BMI.</div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon">📊</div>
+    <div class="feat-title">Analytics Dashboard</div>
+    <div class="feat-desc">Model performance metrics, accuracy comparisons, preprocessing pipeline overview, and risk scoring formula.</div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon">⚡</div>
+    <div class="feat-title">Real-time Inference</div>
+    <div class="feat-desc">Sub-second prediction latency. No GPU required. Lightweight Django backend deployable anywhere.</div>
+  </div>
+</div>
+
+<hr>
+
+<p class="section-label">// DEVELOPMENT TEAM</p>
+<div class="team-grid">
+  <div class="team-card">
+    <div class="team-avatar">R</div>
+    <div class="team-name">Ritik Raj Srivastav</div>
+    <div class="team-role">B.Tech Final Year</div>
+  </div>
+  <div class="team-card">
+    <div class="team-avatar">H</div>
+    <div class="team-name">Harsh Gautam</div>
+    <div class="team-role">B.Tech Final Year</div>
+  </div>
+  <div class="team-card">
+    <div class="team-avatar">R</div>
+    <div class="team-name">Ritik Kumar</div>
+    <div class="team-role">B.Tech Final Year</div>
+  </div>
+  <div class="team-card">
+    <div class="team-avatar">G</div>
+    <div class="team-name">Gaurav Tomar</div>
+    <div class="team-role">B.Tech Final Year</div>
+  </div>
+  <div class="team-card" style="border-color:var(--accent);">
+    <div class="team-avatar" style="font-size:1rem;">🎓</div>
+    <div class="team-name">Ms. Kajal Kori</div>
+    <div class="team-role">Supervisor · Asst. Professor, CSE</div>
+  </div>
+</div>
+
+<div class="card" style="margin-top:2rem;">
+  <p class="section-label">// INSTITUTION</p>
+  <h3 style="margin-bottom:0.4rem;">Sunder Deep Engineering College</h3>
+  <p style="font-family:var(--mono);font-size:0.75rem;color:var(--muted);">Department of Computer Science &amp; Engineering · Ghaziabad, Uttar Pradesh, India</p>
+</div>
+
+<div style="margin-top:1.5rem;padding:1.2rem;border:1px solid var(--warn);border-radius:4px;background:rgba(255,107,53,0.05);">
+  <p style="font-family:var(--mono);font-size:0.78rem;color:var(--warn);line-height:1.7;">
+    ⚠ DISCLAIMER: Healthcare AI is designed as an assistive, educational tool only.
+    It is not a substitute for professional medical diagnosis, treatment, or advice.
+    Always consult a qualified healthcare professional for medical concerns.
+  </p>
+</div>
+{% endblock %}
